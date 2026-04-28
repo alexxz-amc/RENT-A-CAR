@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Canaria Drive — Alquiler de coches en Gran Canaria</title>
+<meta name="description" content="Alquila tu coche en Gran Canaria sin sorpresas. Recogida en aeropuerto, kilometraje ilimitado y atención 24/7." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-text" data-loader>C</span>
+    <span class="loader-text" data-loader>A</span>
+    <span class="loader-text" data-loader>N</span>
+    <span class="loader-text" data-loader>A</span>
+    <span class="loader-text" data-loader>R</span>
+    <span class="loader-text" data-loader>I</span>
+    <span class="loader-text" data-loader>A</span>
+  </div>
+  <div class="loader-bar"><div class="loader-bar-fill" id="loaderFill"></div></div>
+</div>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Navigation -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo" data-magnetic>
+      <span class="logo-mark"></span>
+      <span class="logo-text">Canaria<em>Drive</em></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#flota" data-link>Flota</a>
+      <a href="#proceso" data-link>Proceso</a>
+      <a href="#precios" data-link>Precios</a>
+      <a href="#opiniones" data-link>Opiniones</a>
+      <a href="#faq" data-link>FAQ</a>
+    </nav>
+    <a href="#reservar" class="btn btn-primary" data-magnetic>
+      <span class="btn-label">Reservar</span>
+      <span class="btn-arrow">→</span>
+    </a>
+    <button class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#flota">Flota</a>
+  <a href="#proceso">Proceso</a>
+  <a href="#precios">Precios</a>
+  <a href="#opiniones">Opiniones</a>
+  <a href="#faq">FAQ</a>
+  <a href="#reservar" class="btn btn-primary">Reservar</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-pill" data-reveal>
+        <span class="pill-dot"></span>
+        Disponible en Gran Canaria · Reserva 24/7
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line"><span data-word>Conduce</span> <span data-word>la</span> <span data-word>isla</span></span>
+        <span class="line"><span data-word>a</span> <span data-word>tu</span> <span data-word><em>manera.</em></span></span>
+      </h1>
+
+      <p class="hero-sub" data-reveal>
+        Alquiler de coches en Gran Canaria sin letra pequeña.
+        Recogida en el aeropuerto, kilometraje ilimitado y un coche listo en 5 minutos.
+      </p>
+
+      <div class="hero-actions" data-reveal>
+        <a href="#reservar" class="btn btn-primary btn-lg" data-magnetic>
+          <span class="btn-label">Reservar mi coche</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#flota" class="btn btn-ghost" data-magnetic>
+          <span class="btn-label">Ver flota</span>
+        </a>
+      </div>
+
+      <div class="hero-meta" data-reveal>
+        <div><strong>4.9★</strong><span>Google · 1.240 reseñas</span></div>
+        <div><strong>0€</strong><span>Franquicia con seguro premium</span></div>
+        <div><strong>24/7</strong><span>Atención por WhatsApp</span></div>
+      </div>
+    </div>
+
+    <div class="hero-car" data-parallax="0.2">
+      <div class="hero-car-img" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-scroll" data-reveal>
+      <span>Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>Las Palmas</span><span class="dot">●</span>
+      <span>Maspalomas</span><span class="dot">●</span>
+      <span>Aeropuerto LPA</span><span class="dot">●</span>
+      <span>Puerto de Mogán</span><span class="dot">●</span>
+      <span>Playa del Inglés</span><span class="dot">●</span>
+      <span>Roque Nublo</span><span class="dot">●</span>
+      <span>Agaete</span><span class="dot">●</span>
+      <span>Las Palmas</span><span class="dot">●</span>
+      <span>Maspalomas</span><span class="dot">●</span>
+      <span>Aeropuerto LPA</span><span class="dot">●</span>
+      <span>Puerto de Mogán</span><span class="dot">●</span>
+      <span>Playa del Inglés</span><span class="dot">●</span>
+      <span>Roque Nublo</span><span class="dot">●</span>
+      <span>Agaete</span><span class="dot">●</span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat" data-reveal>
+        <div class="stat-num"><span class="counter" data-target="12500">0</span><em>+</em></div>
+        <div class="stat-label">Clientes en la isla</div>
+      </div>
+      <div class="stat" data-reveal>
+        <div class="stat-num"><span class="counter" data-target="180">0</span></div>
+        <div class="stat-label">Coches en flota</div>
+      </div>
+      <div class="stat" data-reveal>
+        <div class="stat-num"><span class="counter" data-target="98">0</span><em>%</em></div>
+        <div class="stat-label">Reservas sin incidencias</div>
+      </div>
+      <div class="stat" data-reveal>
+        <div class="stat-num"><span class="counter" data-target="5">0</span><em>min</em></div>
+        <div class="stat-label">Recogida media en aeropuerto</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section id="flota" class="section section-fleet">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>· Flota 2026</span>
+        <h2 class="section-title">
+          <span class="line"><span data-word>Un</span> <span data-word>coche</span></span>
+          <span class="line"><span data-word>para</span> <span data-word>cada</span> <span data-word><em>plan.</em></span></span>
+        </h2>
+        <p class="section-sub" data-reveal>
+          Desde un urbano para Las Palmas hasta un SUV para subir al Roque Nublo.
+          Todos con seguro a todo riesgo, kilometraje ilimitado y depósito lleno.
+        </p>
+      </div>
+
+      <div class="fleet-grid">
+        <article class="car-card" data-reveal data-tilt>
+          <div class="car-card-media">
+            <div class="car-img car-img-1"></div>
+            <span class="car-tag">Más alquilado</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3>Citroën C3</h3>
+              <span class="car-cat">Urbano</span>
+            </div>
+            <ul class="car-spec">
+              <li>5 plazas</li><li>Manual</li><li>A/C</li><li>Bluetooth</li>
+            </ul>
+            <div class="car-price">
+              <span class="from">desde</span>
+              <strong>22€</strong>
+              <span class="per">/día</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-reveal data-tilt>
+          <div class="car-card-media">
+            <div class="car-img car-img-2"></div>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3>Volkswagen T-Cross</h3>
+              <span class="car-cat">SUV compacto</span>
+            </div>
+            <ul class="car-spec">
+              <li>5 plazas</li><li>Automático</li><li>Carplay</li><li>Cámara</li>
+            </ul>
+            <div class="car-price">
+              <span class="from">desde</span>
+              <strong>38€</strong>
+              <span class="per">/día</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-reveal data-tilt>
+          <div class="car-card-media">
+            <div class="car-img car-img-3"></div>
+            <span class="car-tag">Eléctrico</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3>Tesla Model 3</h3>
+              <span class="car-cat">Premium EV</span>
+            </div>
+            <ul class="car-spec">
+              <li>5 plazas</li><li>Autopilot</li><li>500 km</li><li>Carga incluida</li>
+            </ul>
+            <div class="car-price">
+              <span class="from">desde</span>
+              <strong>69€</strong>
+              <span class="per">/día</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-reveal data-tilt>
+          <div class="car-card-media">
+            <div class="car-img car-img-4"></div>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3>Jeep Wrangler</h3>
+              <span class="car-cat">4x4 aventura</span>
+            </div>
+            <ul class="car-spec">
+              <li>5 plazas</li><li>4x4</li><li>Techo descapotable</li><li>Off-road</li>
+            </ul>
+            <div class="car-price">
+              <span class="from">desde</span>
+              <strong>89€</strong>
+              <span class="per">/día</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-reveal data-tilt>
+          <div class="car-card-media">
+            <div class="car-img car-img-5"></div>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3>Fiat 500 Cabrio</h3>
+              <span class="car-cat">Descapotable</span>
+            </div>
+            <ul class="car-spec">
+              <li>4 plazas</li><li>Manual</li><li>Cabrio</li><li>Bluetooth</li>
+            </ul>
+            <div class="car-price">
+              <span class="from">desde</span>
+              <strong>45€</strong>
+              <span class="per">/día</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-reveal data-tilt>
+          <div class="car-card-media">
+            <div class="car-img car-img-6"></div>
+            <span class="car-tag">Familias</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3>Seat Alhambra</h3>
+              <span class="car-cat">Monovolumen 7</span>
+            </div>
+            <ul class="car-spec">
+              <li>7 plazas</li><li>Diesel</li><li>3 ISOFIX</li><li>Maletero XL</li>
+            </ul>
+            <div class="car-price">
+              <span class="from">desde</span>
+              <strong>59€</strong>
+              <span class="per">/día</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US — sticky -->
+  <section class="section section-why">
+    <div class="container why-grid">
+      <aside class="why-sticky">
+        <span class="eyebrow" data-reveal>· Por qué CanariaDrive</span>
+        <h2 class="section-title" data-reveal>
+          Sin sorpresas.<br/><em>Solo carretera.</em>
+        </h2>
+        <p data-reveal>Cuatro razones por las que más de 12.000 viajeros eligen volver a alquilar con nosotros cada año.</p>
+      </aside>
+
+      <div class="why-list">
+        <div class="why-item" data-reveal>
+          <span class="why-num">01</span>
+          <h3>Precio cerrado</h3>
+          <p>El precio que ves es el que pagas. Sin tasa de aeropuerto, sin recargos por joven conductor, sin extras escondidos.</p>
+        </div>
+        <div class="why-item" data-reveal>
+          <span class="why-num">02</span>
+          <h3>Recogida en 5 minutos</h3>
+          <p>Mostrador propio en el aeropuerto de Gran Canaria. Llega, escanea tu QR y conduce. Sin colas.</p>
+        </div>
+        <div class="why-item" data-reveal>
+          <span class="why-num">03</span>
+          <h3>Cancelación gratis</h3>
+          <p>Cancela hasta 24 h antes sin coste. Reembolso al instante en la misma tarjeta.</p>
+        </div>
+        <div class="why-item" data-reveal>
+          <span class="why-num">04</span>
+          <h3>Asistencia 24/7</h3>
+          <p>Soporte real por WhatsApp en español, inglés y alemán. Respuesta media: 90 segundos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="proceso" class="section section-process">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-reveal>· Cómo funciona</span>
+        <h2 class="section-title" data-reveal>
+          Reservar tu coche, <em>en 4 pasos.</em>
+        </h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card" data-reveal>
+          <span class="process-num">01</span>
+          <h3>Elige tu coche</h3>
+          <p>Filtra por tipo, plazas o presupuesto y ve el precio total al instante.</p>
+        </div>
+        <div class="process-card" data-reveal>
+          <span class="process-num">02</span>
+          <h3>Reserva online</h3>
+          <p>Pago seguro con tarjeta o PayPal. Sin depósito si eliges el seguro premium.</p>
+        </div>
+        <div class="process-card" data-reveal>
+          <span class="process-num">03</span>
+          <h3>Recoge en LPA</h3>
+          <p>Te esperamos a 2 minutos de la T1 con el coche listo y depósito lleno.</p>
+        </div>
+        <div class="process-card" data-reveal>
+          <span class="process-num">04</span>
+          <h3>Devuelve y vuela</h3>
+          <p>Devolución exprés por QR. Factura en tu email antes de pasar el control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="precios" class="section section-pricing">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-reveal>· Tarifas</span>
+        <h2 class="section-title" data-reveal>
+          Un precio honesto. <em>Tres maneras de viajar.</em>
+        </h2>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card" data-reveal>
+          <h3>Esencial</h3>
+          <p class="price-sub">Para escapadas cortas en la isla</p>
+          <div class="price-amount"><span>22€</span><em>/día</em></div>
+          <ul>
+            <li>✓ Kilometraje ilimitado</li>
+            <li>✓ Seguro básico incluido</li>
+            <li>✓ 1 conductor</li>
+            <li>✓ Asistencia en carretera</li>
+          </ul>
+          <a href="#reservar" class="btn btn-ghost btn-block" data-magnetic>Elegir Esencial</a>
+        </div>
+
+        <div class="price-card price-card-featured" data-reveal>
+          <span class="price-flag">Recomendado</span>
+          <h3>Smart</h3>
+          <p class="price-sub">El equilibrio perfecto para tu viaje</p>
+          <div class="price-amount"><span>38€</span><em>/día</em></div>
+          <ul>
+            <li>✓ Todo lo del plan Esencial</li>
+            <li>✓ Seguro a todo riesgo · 0€ franquicia</li>
+            <li>✓ 2 conductores incluidos</li>
+            <li>✓ Silla infantil gratis</li>
+            <li>✓ Wi-Fi 4G en el coche</li>
+          </ul>
+          <a href="#reservar" class="btn btn-primary btn-block" data-magnetic>Elegir Smart</a>
+        </div>
+
+        <div class="price-card" data-reveal>
+          <h3>Premium</h3>
+          <p class="price-sub">SUV, eléctricos y descapotables</p>
+          <div class="price-amount"><span>69€</span><em>/día</em></div>
+          <ul>
+            <li>✓ Todo lo del plan Smart</li>
+            <li>✓ Coches premium y EV</li>
+            <li>✓ Carga eléctrica incluida</li>
+            <li>✓ Entrega en tu hotel</li>
+            <li>✓ Devolución flexible 24h</li>
+          </ul>
+          <a href="#reservar" class="btn btn-ghost btn-block" data-magnetic>Elegir Premium</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="opiniones" class="section section-testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>· Opiniones</span>
+        <h2 class="section-title" data-reveal>
+          Lo que cuentan los que <em>ya han conducido la isla.</em>
+        </h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <figure class="t-card" data-reveal>
+          <blockquote>"Reservé desde Berlín y a los 8 minutos de aterrizar ya estaba camino a Maspalomas. Brutal."</blockquote>
+          <figcaption>
+            <span class="t-avatar t-a1"></span>
+            <div><strong>Lukas M.</strong><span>Alemania · Tesla Model 3</span></div>
+          </figcaption>
+        </figure>
+        <figure class="t-card" data-reveal>
+          <blockquote>"Sin franquicia y sin sustos. El precio fue exactamente el que vi al reservar. Repito 100%."</blockquote>
+          <figcaption>
+            <span class="t-avatar t-a2"></span>
+            <div><strong>Marta G.</strong><span>Madrid · VW T-Cross</span></div>
+          </figcaption>
+        </figure>
+        <figure class="t-card" data-reveal>
+          <blockquote>"Nos dejaron silla infantil gratis y un Wrangler espectacular para subir al Roque Nublo."</blockquote>
+          <figcaption>
+            <span class="t-avatar t-a3"></span>
+            <div><strong>James &amp; Kate</strong><span>UK · Jeep Wrangler</span></div>
+          </figcaption>
+        </figure>
+        <figure class="t-card" data-reveal>
+          <blockquote>"Cancelé por una tormenta y me devolvieron todo en minutos. Trato 10/10."</blockquote>
+          <figcaption>
+            <span class="t-avatar t-a4"></span>
+            <div><strong>Pablo R.</strong><span>Barcelona · Citroën C3</span></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-faq">
+    <div class="container faq-grid">
+      <div>
+        <span class="eyebrow" data-reveal>· FAQ</span>
+        <h2 class="section-title" data-reveal>
+          Preguntas <em>habituales.</em>
+        </h2>
+        <p data-reveal>¿No encuentras tu respuesta? Escríbenos por WhatsApp y te contestamos en 90 segundos.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" data-reveal>
+          <summary>¿Dónde recojo el coche en Gran Canaria?</summary>
+          <p>En nuestro mostrador a 2 minutos a pie de la T1 del aeropuerto de Gran Canaria (LPA). También entregamos en hoteles del sur sin coste con el plan Premium.</p>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿Necesito depósito o tarjeta de crédito?</summary>
+          <p>Con el seguro Smart o Premium no retenemos depósito. Aceptamos tarjeta de crédito y débito, además de PayPal y Apple Pay.</p>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿El kilometraje es realmente ilimitado?</summary>
+          <p>Sí, en todos los planes. Puedes cruzar la isla cuantas veces quieras sin pagar extras.</p>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿Puedo añadir un segundo conductor?</summary>
+          <p>Gratis en los planes Smart y Premium. En el plan Esencial son 3€/día.</p>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿Qué pasa si tengo un problema durante el viaje?</summary>
+          <p>Asistencia 24/7 por WhatsApp y teléfono. Coche de sustitución en menos de 1 hora en cualquier punto de la isla.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="reservar" class="section section-cta">
+    <div class="container cta-inner">
+      <div class="cta-bg-text" aria-hidden="true">DRIVE</div>
+      <h2 class="cta-title">
+        <span class="line"><span data-word>Tu</span> <span data-word>coche</span> <span data-word>te</span></span>
+        <span class="line"><span data-word>está</span> <span data-word><em>esperando.</em></span></span>
+      </h2>
+      <p data-reveal>Reserva en menos de 60 segundos. Cancela gratis si cambias de planes.</p>
+      <div class="cta-actions" data-reveal>
+        <a href="#" class="btn btn-primary btn-lg" data-magnetic>
+          <span class="btn-label">Reservar mi coche</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#" class="btn btn-ghost" data-magnetic>
+          <span class="btn-label">Hablar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">Canaria<em>Drive</em></span>
+        <p>Alquiler de coches en Gran Canaria, hecho por personas de la isla para gente que quiere descubrirla.</p>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <a href="#">Sobre nosotros</a>
+        <a href="#">Flota</a>
+        <a href="#">Tarifas</a>
+        <a href="#">Blog</a>
+      </div>
+      <div>
+        <h4>Soporte</h4>
+        <a href="#">Centro de ayuda</a>
+        <a href="#">Contacto</a>
+        <a href="#">Estado de mi reserva</a>
+        <a href="#">WhatsApp 24/7</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Aviso legal</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Cookies</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 CanariaDrive · Las Palmas de Gran Canaria</span>
+      <span>Hecho con ☀️ en la isla</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
